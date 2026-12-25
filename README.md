@@ -4,7 +4,7 @@ Screenshots for Mac: capture, annotate, copy text, record your screen. Free, no 
 
 Capture d'écran pour Mac : capture, annote, copie le texte, filme l'écran. Gratuit, sans compte, et tout reste sur ton Mac.
 
-**[snip-mac.vercel.app](https://snip-mac.vercel.app)**
+**[snip.johanncvl.com](https://snip.johanncvl.com)**
 
 [Download / Télécharger](https://github.com/cavalluccijohann/snip-mac/releases/latest/download/Snip.dmg) (macOS 15, Apple silicon)
 
